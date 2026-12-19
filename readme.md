@@ -1,6 +1,6 @@
 # Student Management System
 
-## this is from the munch1
+## this is from the munch3
 
 ## Description
 A simple Student Management System using HTML, CSS and JavaScript.
